@@ -1,0 +1,13 @@
+{
+  "common/src/client/java/ortero/survivalcreativity/com/client/gui/ImaginationListScreen.java": "ce2f150da782eaf9e3a0219dd8cba03febb2dbf2457db09e8cb4c477667ab5d1",
+  "common/src/client/java/ortero/survivalcreativity/com/client/imagination/Imagination.java": "6bf591aaaf33ef3645765ca39853339f07e05db50b6656fbe70393f6a30c21c2",
+  "common/src/client/java/ortero/survivalcreativity/com/client/imagination/ImaginationManager.java": "6d6e8611eb19af14931652ae936e8d839d774257a1dedea663c309ac84617d1a",
+  "common/src/client/java/ortero/survivalcreativity/com/client/imagination/ImaginationMaterials.java": "1318de0ccf48117b21388b56c7a0808e752fdab2a003a457b2fbd2dab74a4707",
+  "common/src/client/java/ortero/survivalcreativity/com/client/imagination/ImaginationShare.java": "db5d9ade5b9d9bb36d9dd3c483ca6bea0bd3eb4e549d950e7c697830b00d5efd",
+  "common/src/client/java/ortero/survivalcreativity/com/client/imagination/SurroundingsWorld.java": "ce85ce1f3aae52af593b3fc151530656158c07a86ea26a041342506a9c3b2045",
+  "common/src/client/java/ortero/survivalcreativity/com/client/prefab/Prefab.java": "9e753dcfc507cde6646977af27dbd457620a616bb4399e1137fb1599294775b3",
+  "common/src/client/java/ortero/survivalcreativity/com/client/prefab/PrefabSession.java": "a7dc940d8423817d54227dce3ab5435123c2c4b6f3bd92d7018328ae89fbfefa",
+  "common/src/client/java/ortero/survivalcreativity/com/client/prefab/PrefabSkyWorld.java": "527b7f1121ab7aa8fdf901007fda09449a1cb229d9d798f07c3346a50e9a65ca",
+  "common/src/client/java/ortero/survivalcreativity/com/client/prefab/PrefabStorage.java": "8c20fa070945429db576fdf34060986859cce40c3f590a38e9a00bb35ceb450e",
+  "common/src/main/resources/assets/survivalcreativitymod/lang/en_us.json": "3194ecc3e0d268c2feca3ad13f74a7f5b5c4fd1a8f707ca12badb1f86829995b"
+}
